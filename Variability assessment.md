@@ -47,7 +47,7 @@ awk 'BEGIN{OFS="\t"}{print $1, $2-1, $3}' "$probe_folder/probe_ITS2_named.bed" >
 # region lookup file generation
 awk 'BEGIN{OFS="\t"}{for(p=$2+1;p<=$3;p++) print $1, p, $4}' "$probe_folder/probe_ITS2_named.bed" > "$output/region_lookup.txt"
 ```
-# Creating mpileups
+# Creating mpileups for probe genomic sites
 ```bash
 #!/bin/bash -l
 
@@ -275,7 +275,7 @@ awk 'BEGIN{OFS="\t"}{print $1, $2-1, $3}' "primer_sites_named.bed" > "primer_sit
 awk 'BEGIN{OFS="\t"}{for(p=$2;p<=$3;p++) print $1, p, $4, $5}' "primer_sites_named.bed" \
     > "primer_region_lookup.txt"
 ```
-# Creating mpileups containing
+# Creating mpileups containing primer genomic sites
 ```bash
 #!/bin/bash -l
 
