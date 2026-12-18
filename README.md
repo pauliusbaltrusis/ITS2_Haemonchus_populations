@@ -8,7 +8,7 @@ Code and scripts related to the manuscript _Baltrusis et al. 2026, Methodologica
 [Kraken2-Bracken analysis](https://github.com/pauliusbaltrusis/ITS2_Haemonchus_populations/blob/main/Kraken2-Bracken%20analysis.md)
 
 ### Comparing the (%) frequencies of H. contortus obtained through WGS (Kraken2-Bracken) and digital PCR and visualizations:
-[Sequencing and ddPCR comparison](https://github.com/pauliusbaltrusis/ITS2_Haemonchus_populations/blob/main/Sequencing%20and%20ddPCR%20comparison.md)
+[ddPCR and sequencing comparison](https://github.com/pauliusbaltrusis/ITS2_Haemonchus_populations/blob/main/Sequencing%20and%20ddPCR%20comparison.md)
 
 ### Performing the PCA and the following visualization of the data:
 [PCA](https://github.com/pauliusbaltrusis/ITS2_Haemonchus_populations/blob/main/PCA.md)
