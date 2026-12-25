@@ -1,7 +1,7 @@
 # Estimating read fraction % containing 3 or more mutated alleles (compared to the ref genome) in the loci overlapping the Hc & Univ probes
 ## Padding the region by 150 bp on each side, extracting smaller .bam files, indexed .bai and ref genome
 
-probe_regions.bed is either "probe_ITS2_Hc.bed" or "probe_ITS_Uni.bed" from [P&P Heatmaps.md](https://github.com/pauliusbaltrusis/ITS2_Haemonchus_populations/blob/main/Variability assessment.md)
+probe_regions.bed is either "probe_ITS2_Hc.bed" or "probe_ITS_Uni.bed" from [Variability assessment](https://github.com/pauliusbaltrusis/ITS2_Haemonchus_populations/blob/main/Variability%20assessment.md)
 
 ```bash
 module load samtools/1.20 
